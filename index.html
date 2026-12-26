@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f97316">
+  <meta name="description" content="유튜브 @everyday_invite(일상으로의 초대) 쿠팡 파트너스 추천템 1~25편을 한눈에 보고 바로 구매할 수 있는 링크 모음입니다.">
+  <meta property="og:title" content="🛒 일상으로의 초대 추천템 전체 모음 (1~25편)">
+  <meta property="og:description" content="쿠팡 파트너스 추천템 1~25편 — 편 번호나 상품명으로 검색하고 쿠팡에서 바로 구매하세요.">
+  <meta property="og:type" content="website">
+  <title>🛒 일상으로의 초대 추천템 모음 (1~25편) | @everyday_invite</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <p class="channel">
+      <span class="channel-handle">@everyday_invite</span>
+      <span class="channel-name">일상으로의 초대</span>
+    </p>
+    <h1>🛒 추천템 전체 모음</h1>
+    <p class="hero-sub">1~25편 · 마음에 드는 상품을 누르면 쿠팡으로 바로 이동해요</p>
+  </header>
+
+  <div class="controls" id="controls">
+    <div class="search-wrap">
+      <span class="search-icon" aria-hidden="true">🔍</span>
+      <input
+        id="search"
+        class="search"
+        type="search"
+        inputmode="search"
+        enterkeyhint="search"
+        autocomplete="off"
+        placeholder="편 번호 또는 상품명 검색 (예: 25, 전기요, 핫팩)"
+        aria-label="편 번호 또는 상품명으로 검색"
+      >
+      <button id="clear-search" class="clear-search" type="button" aria-label="검색어 지우기" hidden>✕</button>
+    </div>
+    <div class="toolbar">
+      <div class="sort" role="group" aria-label="정렬 순서">
+        <button type="button" class="sort-btn is-active" data-sort="desc" aria-pressed="true">최신순</button>
+        <button type="button" class="sort-btn" data-sort="asc" aria-pressed="false">번호순</button>
+      </div>
+      <span id="count" class="count" aria-live="polite"></span>
+    </div>
+  </div>
+
+  <p class="disclosure" id="disclosure">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+
+  <main>
+    <ul id="list" class="list" aria-label="추천템 목록"></ul>
+    <div id="empty" class="empty" hidden>
+      <p class="empty-title">검색 결과가 없어요.</p>
+      <p class="empty-sub">편 번호(예: 25)나 상품명 일부(예: 핫팩)로 다시 검색해 보세요.</p>
+      <button type="button" id="reset-search" class="reset-btn">전체 상품 보기</button>
+    </div>
+    <noscript>
+      <p class="noscript">상품 목록을 보려면 브라우저에서 JavaScript를 켜 주세요.</p>
+    </noscript>
+  </main>
+
+  <footer class="footer">
+    <p class="disclosure footer-disclosure">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    <p class="footer-note" id="price-note">가격은 확인 시점의 쿠팡 판매가이며, 쿠팡에서 수시로 변동될 수 있습니다.</p>
+    <p class="footer-channel">
+      유튜브 <a href="https://www.youtube.com/@everyday_invite" target="_blank" rel="noopener">@everyday_invite 일상으로의 초대</a>
+    </p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

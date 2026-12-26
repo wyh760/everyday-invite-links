@@ -1,0 +1,5 @@
+/images/*
+  Cache-Control: public, max-age=86400
+
+/products.json
+  Cache-Control: public, max-age=300
