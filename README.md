@@ -1,13 +1,13 @@
 # everyday-invite-links
 
-유튜브 채널 [@everyday_invite (일상으로의 초대)](https://www.youtube.com/@everyday_invite)의 쿠팡 파트너스 추천템 1~25편을 한눈에 보고 바로 구매할 수 있는 모바일 링크 모음 페이지입니다.
+유튜브 채널 [@everyday_invite (일상으로의 초대)](https://www.youtube.com/@everyday_invite)의 쿠팡 파트너스 추천템 1~35편을 한눈에 보고 바로 구매할 수 있는 모바일 링크 모음 페이지입니다.
 
 - 배포: Cloudflare Pages — https://everyday-invite-links.pages.dev
-- 구성: 정적 HTML/CSS/JS + `products.json` + `images/ep01.jpg ~ ep25.jpg` (200×200 썸네일)
+- 구성: 정적 HTML/CSS/JS + `products.json` + `images/ep01.jpg ~ ep35.jpg` (200×200 썸네일)
 
 ## 새 편(26편, 27편…) 추가하는 법
 
-1. `images/`에 정사각형 썸네일을 `ep26.jpg`(200×200, JPG)로 올립니다.
+1. `images/`에 정사각형 썸네일을 `ep36.jpg`(200×200, JPG)로 올립니다.
 2. `products.json`의 `products` 배열 맨 끝에 한 항목을 추가합니다.
 
 ```json
@@ -16,7 +16,7 @@
   "name": "상품명, 옵션",
   "price": 9900,
   "short_url": "https://link.coupang.com/a/xxxxxxx",
-  "image": "images/ep26.jpg"
+  "image": "images/ep36.jpg"
 }
 ```
 

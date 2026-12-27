@@ -7,7 +7,7 @@
     "partners_id": "AF7437674"
   },
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-  "price_note": "가격은 확인 시점(2026.12.26 기준)의 쿠팡 판매가이며, 쿠팡에서 수시로 변동될 수 있습니다.",
+  "price_note": "가격은 확인 시점(2026.12.27 기준)의 쿠팡 판매가이며, 쿠팡에서 수시로 변동될 수 있습니다.",
   "updated_at": "2026-12-27",
   "products": [
     {
@@ -184,6 +184,76 @@
       "price": 16480,
       "short_url": "https://link.coupang.com/a/jNAx20Rr9o",
       "image": "images/ep25.jpg"
+    },
+    {
+      "episode": 26,
+      "name": "CJ제일제당 햇반 백미밥, 210g, 24개",
+      "price": 26600,
+      "short_url": "https://link.coupang.com/a/jOnnp2o9jo",
+      "image": "images/ep26.jpg"
+    },
+    {
+      "episode": 27,
+      "name": "농심 신라면, 120g, 40개",
+      "price": 29560,
+      "short_url": "https://link.coupang.com/a/jOnpNnc8ia",
+      "image": "images/ep27.jpg"
+    },
+    {
+      "episode": 28,
+      "name": "비트 때가쏙 진드기 일반 액상세제 리필, 2L, 2개",
+      "price": 10000,
+      "short_url": "https://link.coupang.com/a/jOnr3Ke9u0",
+      "image": "images/ep28.jpg"
+    },
+    {
+      "episode": 29,
+      "name": "쿤달 시그니처 퍼퓸 디퓨저 세트, 히노키, 500ml, 2개",
+      "price": 17900,
+      "short_url": "https://link.coupang.com/a/jOnuhuyJQO",
+      "image": "images/ep29.jpg"
+    },
+    {
+      "episode": 30,
+      "name": "에스트라 아토베리어365 크림 플러스, 90ml, 1개",
+      "price": 27680,
+      "short_url": "https://link.coupang.com/a/jOnwgKpfO0",
+      "image": "images/ep30.jpg"
+    },
+    {
+      "episode": 31,
+      "name": "신일 전기 석영관 히터, SEH-W800S, 화이트",
+      "price": 19900,
+      "short_url": "https://link.coupang.com/a/jOnydofsdM",
+      "image": "images/ep31.jpg"
+    },
+    {
+      "episode": 32,
+      "name": "1+1 글램가드 따뜻한 겨울용 스마트폰 터치 기모 방한 장갑 2개",
+      "price": 7900,
+      "short_url": "https://link.coupang.com/a/jOnAbvY232",
+      "image": "images/ep32.jpg"
+    },
+    {
+      "episode": 33,
+      "name": "탐사 베이킹소다 주방세제 레몬향, 780ml, 2개",
+      "price": 4890,
+      "short_url": "https://link.coupang.com/a/jOnCkBUbgi",
+      "image": "images/ep33.jpg"
+    },
+    {
+      "episode": 34,
+      "name": "페레로로쉐 콜렉션 초콜릿 24p, 259g, 1개",
+      "price": 22670,
+      "short_url": "https://link.coupang.com/a/jOnEdYIxXw",
+      "image": "images/ep34.jpg"
+    },
+    {
+      "episode": 35,
+      "name": "종근당건강 락토핏 생유산균 코어, 120g, 1개",
+      "price": 13000,
+      "short_url": "https://link.coupang.com/a/jOnTqjE2SG",
+      "image": "images/ep35.jpg"
     }
   ]
 }
